@@ -7,13 +7,18 @@
   <style>
     :root { --bg: #EDF2EC; --card: #F8FAF7; --ink: #1F2A24; --muted: #52635A; --accent: #1B7A68; --border: rgba(31,42,36,0.12); }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
-    main { max-width: 760px; margin: 40px auto; padding: 0 20px 64px; }
+    main { max-width: 820px; margin: 40px auto; padding: 0 20px 64px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 32px; }
     h1 { margin-top: 0; font-size: 1.9rem; letter-spacing: -0.02em; }
-    h2 { margin-top: 28px; font-size: 1.15rem; color: var(--accent); }
-    p { color: var(--muted); }
+    h2 { margin-top: 30px; font-size: 1.15rem; color: var(--accent); }
+    h3 { margin-top: 18px; font-size: 1rem; }
+    p, li { color: var(--muted); }
+    ul, ol { padding-left: 22px; margin: 8px 0; }
+    li { margin: 4px 0; }
     a { color: var(--accent); }
     .contact { background: rgba(27,122,104,0.08); border-radius: 14px; padding: 16px 20px; margin: 20px 0; }
+    .note { background: rgba(27,122,104,0.07); border-left: 3px solid var(--accent); border-radius: 8px; padding: 10px 14px; margin: 12px 0; font-size: 0.95rem; }
+    code { background: rgba(31,42,36,0.07); border-radius: 4px; padding: 1px 5px; font-size: 0.92em; }
   </style>
 </head>
 <body>
@@ -25,19 +30,130 @@
         Please include your iPad or Mac model, OS version, and MIDI piano model (if applicable).
       </div>
 
-      <h2>How do I connect a USB or Bluetooth MIDI piano?</h2>
-      <p>Connect a USB-C / USB-B cable directly to your iPad or Mac for instant plug-and-play MIDI detection. For wireless Bluetooth MIDI, open the MIDI Piano menu inside GrandClef and choose Pair Bluetooth MIDI.</p>
+      <h2>Getting around the app</h2>
+      <p>GrandClef has three main screens: <strong>Library</strong> (all pieces), <strong>Studio</strong> (score, playback and practice tools) and <strong>Conservatory</strong> (curriculum, note drills and song tiers). Use the Library / Learn controls in the toolbar to switch between them; opening a song in the Library takes you to the Studio.</p>
+      <ul>
+        <li><strong>Library:</strong> filter with <em>All</em>, tag chips (such as <em>Public Domain</em> or <em>Imported</em>) and <em>Favorites</em>. Search matches title, key, artist metadata and tags. Tap a song to open it; use a song's menu for <em>Edit Score</em> (imported songs), favorites and deletion; <em>Select</em> mode batch-deletes imported songs.</li>
+        <li><strong>Studio:</strong> the Grand Staff / Flow view, on-screen piano, transport controls (Play/Pause, Stop &amp; Rewind, Tempo), Wait Mode, the Level/Key control for Playing Levels, transpose and octave shifts, Loop, and the tools for Coach, Score Editor and settings.</li>
+        <li><strong>Conservatory:</strong> tabs for <em>Journey</em> (24 chapters, 4 units each), <em>Note Lab</em> (sight-reading drills) and <em>Songs</em> (the 25 classical works and their tiers), plus narrated <em>Teacher Masterclasses</em>.</li>
+      </ul>
 
-      <h2>Which file formats can I import?</h2>
-      <p>GrandClef supports local audio files (.mp3, .m4a, .wav, .flac, .aiff), standard MIDI files (.mid, .midi), and .grandclef packages via Files or iCloud Drive. All transcription runs 100% locally on your device.</p>
+      <h2>Opening a song and practising</h2>
+      <ul>
+        <li>Tap a piece in the Library to open it in the Studio. Tap the staff or Flow view to pause instantly.</li>
+        <li><strong>Playback:</strong> Play/Pause, Stop &amp; Rewind, and Tempo from 25% to 150%. Loop the current bar, expand or shrink the loop range, and exit the loop to return to the whole piece.</li>
+        <li><strong>Hands:</strong> Mute RH or LH, choose a <em>Practice Hand</em> (Both / Right / Left), and turn on <em>Simplified left hand</em>. When the piece includes the original audio, you can choose the playback source (notation, MIDI, or original audio).</li>
+        <li><strong>Views:</strong> choose Split (staff + piano), Sheet (score only) or Falling (falling-bar piano). Inside the sheet, switch between <strong>Flow</strong> (scrolling staff) and <strong>Page</strong> (full-page sheet). Toggle note labels (off / ledger-line notes only / all notes), fingerings and hand-position guidance, and zoom the Flow or Page view.</li>
+        <li><strong>Themes:</strong> five themes in Settings — Sage, Cream, Mist, Vellum and Evening.</li>
+        <li><strong>Mac keyboard shortcuts:</strong> Space (Play/Pause), ⌘. (Stop &amp; Rewind), ⌘1 (Flow), ⌘2 (Page), ⇧⌘W (Wait Mode), ⌘L (Guided Practice Coach), ⌘N (Add Song).</li>
+      </ul>
 
-      <h2>How do Playing Levels and Transposition work?</h2>
-      <p>Tap the Level pill in the top bar of any song to switch between Starter (C3–C4, max 1 black key), Easy (max 2), Intermediate (max 3), Advanced (max 4), and Original (all 12 keys unlocked). Fingerings and hand-position guidance recalculate automatically. Playing levels other than Original, 12-Key Transpose and Octave Shifts require GrandClef Pro; the free tier plays the Original arrangement.</p>
+      <h2>Playing Levels, 12-Key Transpose and Octave Shifts</h2>
+      <p>Open the <strong>Level / Key</strong> control in the Studio (the pill in the Studio bar / floating transport capsule). Everything you change here is applied to the score immediately — staff notation, fingerings, hand-position guidance and playback all update.</p>
+      <h3>Playing Levels</h3>
+      <ul>
+        <li><strong>Starter</strong> — both hands stay within C3–C4 with at most one black key.</li>
+        <li><strong>Easy</strong> — simplified melody with a calm bass line (≤ 2 sharps/flats).</li>
+        <li><strong>Intermediate</strong> — fuller two-hand texture (≤ 3 sharps/flats).</li>
+        <li><strong>Advanced</strong> — closer to the original with richer harmony (≤ 4 sharps/flats).</li>
+        <li><strong>Original</strong> — the full original score, with all 12 keys available.</li>
+      </ul>
+      <p>Choosing a level re-arranges the piece and recalculates fingerings and hand-position guidance. If the original key has more sharps or flats than the level allows, the app automatically eases the key and reports the original and eased keys.</p>
+      <h3>12-Key Transpose</h3>
+      <p>Use the <strong>Key · Transpose</strong> grid to pick any of the 12 keys. In Starter, Easy, Intermediate and Advanced, keys beyond the level's sharp/flat limit are locked to keep the arrangement playable — switch to <strong>Original</strong> to use all 12 keys. For the Original level you can also step the transposition up or down by semitones (±6 semitones relative to the current key). Fingerings and hand guidance recalculate for the new key.</p>
+      <h3>Octave Shifts</h3>
+      <p>The <strong>Octave</strong> control offers <em>−1 Oct</em>, <em>Original</em>, <em>+1 Oct</em> (left hand) and <em>RH −1</em> (right hand). The octave row is hidden in Starter, which always stays within C3–C4. Shifting an octave moves the notes on the staff and in playback, and fingerings update accordingly.</p>
+      <div class="note">Non-Original Playing Levels, 12-Key Transpose and Octave Shifts are part of <strong>GrandClef Pro</strong>. The Free Preview plays the <strong>Original</strong> arrangement (no transposition, no octave shift). If a Pro subscription expires, any active arrangement returns to Original.</div>
 
-      <h2>How does Wait Mode work?</h2>
-      <p>Enable Wait in the Flow bar. Playback pauses automatically on each upcoming note or chord until you play the matching keys on your connected MIDI piano.</p>
+      <h2>Importing your own music and on-device transcription</h2>
+      <p>Importing and transcription are part of <strong>GrandClef Pro</strong>. Everything runs on your device; imported files are never uploaded.</p>
+      <h3>How to import</h3>
+      <ol>
+        <li>In the Library (or the Studio toolbar) choose <strong>Import</strong>.</li>
+        <li>Choose <strong>Import Files (Single or Multiple)</strong> or <strong>Import Entire Folder</strong> (a folder is scanned recursively for supported files).</li>
+        <li>You can also open a supported file with GrandClef from the Files app, AirDrop, or drag-and-drop where your system offers it.</li>
+        <li>During a batch, GrandClef shows progress and a summary when finished. Imported songs appear under the <strong>Imported</strong> filter in the Library.</li>
+      </ol>
+      <h3>Supported formats</h3>
+      <ul>
+        <li><strong>Audio:</strong> MP3, M4A, WAV, FLAC, AIFF / AIF, AAC, CAF.</li>
+        <li><strong>MIDI:</strong> <code>.mid</code>, <code>.midi</code>.</li>
+        <li><strong>GrandClef packages:</strong> <code>.grandclef</code> (and <code>.zip</code> packages containing <code>manifest.json</code> and tier files).</li>
+      </ul>
+      <h3>What transcription does</h3>
+      <ul>
+        <li>Audio files are decoded locally, converted to 16 kHz mono and transcribed with the built-in CoreML piano transcription model (running entirely on-device). MIDI files are parsed directly.</li>
+        <li>The arranger detects key, tempo and meter, separates the two hands, assigns fingerings, builds four playable difficulty tiers and engraves a Grand Staff score. The imported song is saved in the app's private on-device storage.</li>
+        <li>For audio, embedded title, artist and genre tags are read when present. For MIDI, the track title or file name is used. Embedded album artwork is ignored; GrandClef assigns a curated cover.</li>
+      </ul>
+      <p>Best results come from piano-centric recordings with a clear melody. Dense orchestral or noisy recordings may need corrections in the Score Editor (imported songs only). Long recordings use more memory and take longer — split very long audio into shorter parts before importing.</p>
+      <h3>Managing imported songs</h3>
+      <ul>
+        <li>Open a song, pick a playing level, use <strong>Edit Score</strong> (see below), or delete it from its menu. <em>Select</em> mode deletes several imported songs at once.</li>
+        <li>Each imported song keeps a compact copy of its source data, so the song's upgrade action in the Library can re-arrange it without the original MP3 or MIDI file.</li>
+        <li>You are responsible for having the right to import any personal audio or MIDI file (see the Terms of Use).</li>
+      </ul>
 
-      <p style="margin-top: 32px; font-size: 0.9rem;"><a href="./privacy.html">Privacy Policy</a> · <a href="./index.html">GrandClef Home</a></p>
+      <h2>Editing imported scores (Score Editor)</h2>
+      <p>The <strong>Score Editor</strong> lets you correct notes and bars in your own imported songs — for example, removing noise-induced extra bars, correcting stray notes, or adjusting timing. It is available for <strong>imported songs only</strong> and requires <strong>GrandClef Pro</strong>. Built-in classical and Conservatory scores are read-only.</p>
+      <h3>How to open the Score Editor</h3>
+      <ul>
+        <li><strong>Library:</strong> open the song's menu (•••) and choose <strong>Edit Score</strong>.</li>
+        <li><strong>Studio:</strong> tap <strong>Edit Score</strong> in the toolbar (the editor opens as the Score Editor panel).</li>
+      </ul>
+      <h3>What you can change</h3>
+      <ul>
+        <li>Pick any bar and edit its notes: <strong>hand/staff</strong> (RH Treble / LH Bass), <strong>pitch</strong> (choose from the note list or step ±1 semitone, with audition), <strong>beat in the bar</strong>, <strong>duration</strong> (1/16th through whole, including dotted values) and <strong>velocity</strong>.</li>
+        <li><strong>Add RH Note</strong> / <strong>Add LH Note</strong> to insert a note, or delete a note with its trash button.</li>
+        <li><strong>Delete Bar</strong> removes the current bar and shifts the following bars (the last remaining bar cannot be deleted).</li>
+        <li><strong>Play Bar</strong> auditions the selected bar to check the rhythm.</li>
+      </ul>
+      <h3>Saving and restoring versions</h3>
+      <p>Enter an optional version note and tap <strong>Save Version &amp; Re-Engrave</strong>. Each save creates a new, restorable version and re-engraves the Grand Staff score. <strong>Discard</strong> reverts unsaved edits. The version list lets you <strong>Restore</strong> any earlier version of the score.</p>
+
+      <h2>Connecting a USB or Bluetooth MIDI piano</h2>
+      <ul>
+        <li><strong>USB:</strong> connect the piano to your iPad (USB-C adapter if needed) or Mac with a USB cable. If it is not listed, open <strong>MIDI</strong> in the Studio toolbar and tap <strong>Rescan Devices</strong>.</li>
+        <li><strong>Bluetooth MIDI:</strong> put your piano in Bluetooth MIDI pairing/advertising mode, open <strong>MIDI</strong> → <strong>Pair Bluetooth MIDI</strong> on iPad (or use Audio MIDI Setup on macOS), select your piano, and wait for it to appear in the connected devices list.</li>
+        <li>GrandClef plays sound through the system playback audio route, so audio continues even with the iPad silent switch on. Notes you play light up on the on-screen piano; on-screen taps always work without a physical keyboard.</li>
+      </ul>
+      <h3>Wait Mode</h3>
+      <p>Turn on <strong>Wait</strong> in the transport / Flow bar. Playback pauses at each note or chord until you play the matching keys on your connected MIDI piano, then continues. The display shows missing notes, wrong notes, played notes, accuracy and your current streak. Make sure the correct hand(s) are active and press all notes of the current chord.</p>
+
+      <h2>Conservatory (Academy)</h2>
+      <ul>
+        <li><strong>Journey</strong> — 24 chapters across 5 acts, 4 interactive units each (96 units). Chapter 1 is free; chapters 2–24 require GrandClef Pro. Open a unit to practise its engraved example with the on-screen or MIDI piano; units award stars, accuracy, BPM records and mastered keys across all 12 keys.</li>
+        <li><strong>Teacher Masterclasses</strong> — one narrated masterclass per chapter (4 scenes each, 24 chapters) with an animated hand/key visual stage, narration, highlighted keys and formula chips.</li>
+        <li><strong>Note Sight-Reading Lab</strong> — daily/quick treble and bass note drills that track attempts, correct answers, streaks, mastery per note and average response time.</li>
+        <li><strong>Songs</strong> — all 25 classical pieces with their difficulty tiers. Tiers unlock with chapter progress and GrandClef Pro; opening a tier loads its engraved score into the practice player.</li>
+        <li><strong>Guided Practice Coach</strong> — open Coach from the Studio tools. Tabs: <em>Plan</em> (today's plan), <em>Bars</em> (measure-level diagnostics and trouble windows), <em>Scales</em> (scale/technique drills and warm-ups), <em>Chords</em>, <em>Ear</em> (ear training), <em>Stats</em> and <em>MIDI</em>.</li>
+      </ul>
+
+      <h2>Settings, backup and iCloud sync</h2>
+      <ul>
+        <li><strong>Theme</strong> (Sage, Cream, Mist, Vellum, Evening) and <strong>Keep Screen Awake</strong> (iPad: prevents dimming during playback, transcription or batch imports).</li>
+        <li><strong>MIDI Piano</strong> — Bluetooth MIDI pairing and device rescan.</li>
+        <li><strong>Progress &amp; Backup</strong> — automatic on-device backup, <strong>iCloud Sync</strong> (when signed in to iCloud on your devices, compact progress syncs privately between your iPad and Mac using Apple's iCloud Key-Value storage; GrandClef never sees it), <strong>Export Progress Backup</strong> (saves a JSON file to Files/iCloud Drive) and <strong>Restore Progress Backup</strong> (validates and merges, keeping the best results).</li>
+        <li><strong>About &amp; Licenses</strong> — version, plan, subscription management and Restore Purchases, Help &amp; Support, Privacy Policy, Terms of Use, and full open-source, model and audio attributions.</li>
+      </ul>
+
+      <h2>Free Preview vs GrandClef Pro</h2>
+      <p><strong>Free Preview</strong> includes 3 classical pieces (Für Elise, Prelude in C major, Gymnopédie No. 1, with their Academy tiers), Conservatory Chapter 1, the Original arrangement, Flow and Page Sheet views, the on-screen piano, USB/Bluetooth MIDI with Wait Mode, the Practice Coach and the Note Sight-Reading Lab.</p>
+      <p><strong>GrandClef Pro</strong> is an optional auto-renewable monthly subscription. It unlocks all 25 classical works (with all tiers), all 24 Conservatory chapters (96 units and 24 narrated masterclasses), all 5 Playing Levels, 12-Key Transpose, Octave Shifts, unlimited on-device audio/MIDI import and transcription, and the Score Editor for imported songs only. Current subscription terms — including any introductory offer and eligibility — are shown in the App Store and in the app's paywall before purchase. Restore Purchases is available in the paywall and in About &amp; Licenses; Manage Subscription opens from the paywall on iPad or via your Apple Account settings.</p>
+
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li><strong>No sound:</strong> check the volume and that neither hand is muted; confirm Tempo/Play in the Studio. On iPad the app plays through the playback audio route even when the silent switch is on. If you use Bluetooth audio or MIDI, reconnect the route.</li>
+        <li><strong>MIDI piano not detected:</strong> check the cable/adapter, put the piano in MIDI mode, open <strong>MIDI → Rescan Devices</strong>; for wireless use <strong>Pair Bluetooth MIDI</strong>.</li>
+        <li><strong>Wait Mode not advancing:</strong> make sure Wait is on, the correct hand(s) are active, and you play all notes of the current chord (including held notes). The accuracy panel shows missing or wrong notes.</li>
+        <li><strong>Import fails:</strong> confirm the format is supported and not DRM-protected; try copying the file locally out of iCloud Drive first; split very long audio files; for <code>.grandclef</code> confirm the package is valid.</li>
+        <li><strong>Locked song or chapter:</strong> those items are part of GrandClef Pro — use Restore Purchases if you already subscribed.</li>
+        <li><strong>Score looks wrong after editing:</strong> open the version list in the Score Editor (or Studio) and restore an earlier version.</li>
+        <li><strong>Progress missing on another device:</strong> sign in to the same Apple Account/iCloud on both devices and check Settings for iCloud sync status. You can also transfer progress with Export Progress Backup and Restore Progress Backup.</li>
+        <li><strong>App shows a reload error:</strong> wait a moment and tap Retry; if it persists, force-quit and reopen GrandClef.</li>
+      </ul>
+
+      <p style="margin-top: 32px; font-size: 0.9rem;"><a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Use</a> · <a href="./index.html">GrandClef Home</a></p>
     </div>
   </main>
 </body>
